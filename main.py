@@ -1,7 +1,7 @@
 import os
 import pathlib
 
-LINE = "Formula: [Name], quick win for [team goal] | Example: Maya, quick win for cutting onboarding time"
+LINE = "Formula: [Name], your [metric] vs [peer benchmark] | Example: Sara, your trial-to-paid rate vs the 31% median"
 
 
 def main() -> None:
